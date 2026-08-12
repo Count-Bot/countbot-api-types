@@ -9,6 +9,7 @@ export interface CountResult {
   delete?: boolean;
   reaction?: string | null;
   suddenDeath?: boolean;
+  incorrectCountRole?: string | null;
   achievement?: {
     notification: boolean;
     achievements: AchievementResult[];
