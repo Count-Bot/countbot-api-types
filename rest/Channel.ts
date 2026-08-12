@@ -13,6 +13,7 @@ export interface RESTPatchAPIChannelJSONBody {
   itemUse?: boolean;
   consecutiveCounting?: boolean;
   suddenDeath?: boolean;
+  incorrectCountRole?: string | null;
   deleteIncorrect?: boolean;
   achievementNotifications?: boolean;
   milestoneNotifications?: boolean;
