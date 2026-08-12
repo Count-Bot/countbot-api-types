@@ -1,6 +1,6 @@
 {
   "name": "@count-bot/api-types",
-  "version": "0.20.1",
+  "version": "0.21.0",
   "description": "API types for CountBot",
   "author": {
     "name": "CountBot",
@@ -27,7 +27,7 @@
     "rimraf": "^6.1.2",
     "typescript": "^5.8.3",
     "typescript-eslint": "^8.32.1",
-    "vitest": "^4.1.7"
+    "vitest": "^4.1.10"
   },
   "files": [
     "{payloads,rest,utils}/**/*.{d.ts,js,js.map}",
