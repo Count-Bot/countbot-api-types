@@ -5,6 +5,7 @@ export enum AchievementId {
   CounterAmateur = 'COUNTER_AMATEUR',
   CounterExperienced = 'COUNTER_EXPERIENCED',
   CounterLegendary = 'COUNTER_LEGENDARY',
+  CounterGod = 'COUNTER_GOD',
   ItemScavenger = 'ITEM_SCAVENGER',
   ItemSeeker = 'ITEM_SEEKER',
   ItemHunter = 'ITEM_HUNTER',
